@@ -13,11 +13,14 @@ column name   | data type | details|
 * index on session_token, unique: true
 
 
-# movies
+# movies / TV shows(?)
 column name   | data type | details|
 ------------- |-------------| -----|
 `id`          | integer | not null, primary key |
 `info`        | text | not null |
+`rating`      | integer | not null |
+
+* rating at this point is unsure how to do it for now
 
 
 # reviews
