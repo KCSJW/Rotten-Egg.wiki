@@ -37,5 +37,5 @@ column name   | data type | details|
 
 * author_id references users
 * movie_id references movies
-* index on author_id & movie_id
+* index on [:author_id, :movie_id], unique: true
 
