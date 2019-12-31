@@ -12,6 +12,7 @@ column name   | data type | details|
 * index on username, unique: true
 * index on session_token, unique: true
 
+
 # movies
 column name   | data type | details|
 ------------- |-------------| -----|
