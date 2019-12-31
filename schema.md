@@ -21,6 +21,7 @@ column name   | data type | details|
 `rating`      | integer | not null |
 
 * rating at this point is unsure how to do it for now
+* info column might change to tables like: actors, casting, yr
 
 
 # reviews
