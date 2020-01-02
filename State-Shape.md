@@ -1,6 +1,6 @@
 {
-   users : {
-        byId : {
+  entities: {
+      users : {
             "user1" : {
                 username : "user1",
                 name : "User 1",
@@ -20,10 +20,8 @@
                 reviews : []
             }
         },
-        allIds : ["user1", "user2", "user3"]
     }
     movies : {
-        byId : {
             "movie1" : {
                 id : "1",
                 title : "......",
@@ -39,10 +37,8 @@
                 reviews : ["reviews2"]
             }
         },
-        allIds : ["movie1", "movie2"]
     },
     reviews : {
-        byId : {
             "reviews1" : {
                 id : "1",
                 body : ".....",
@@ -58,6 +54,18 @@
                 movie_id : "2",
             }
         },
-        allIds : ["reviews1", "reviews2"]
-    },
+         errors: {
+           login: ["Incorrect username/password combination"],
+           review: ["Body cannot be blank"]
+      },
+      ui: {
+          modal: null  
+      },
+      session: {
+          current_user{
+                id: 1,
+                username: "user1"
+               }
+       },
+   }
 }
