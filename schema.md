@@ -4,6 +4,7 @@ column name   | data type | details|
 ------------- |-------------| -----|
 `id`            | integer  | not null, primary key |
 `username`      | string      |   not null, indexed, unique |
+`top_critic`  | boolean | not null |
 `password_digest` | string     |  not null |
 `session_toke` |  string | not null, indexed, unique |
 `created_at` | datetime | not null |
@@ -11,17 +12,18 @@ column name   | data type | details|
 
 * index on username, unique: true
 * index on session_token, unique: true
+* top_critic will in boolean true / false
 
 
-# movies / TV shows(?)
+# movies 
 column name   | data type | details|
 ------------- |-------------| -----|
 `id`          | integer | not null, primary key |
-`info`        | text | not null |
-`rating`      | integer | not null |
-
-* rating at this point is unsure how to do it for now
-* info column might change to tables like: actors, casting, yr
+`title`        | string | not null |
+`year`        | integer | not null |
+`avg_rating` | integer |   (?)     |
+`created_at` | datetime | not null |
+`updated_at` | datetime | not null |
 
 
 # reviews
