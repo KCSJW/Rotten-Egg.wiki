@@ -8,13 +8,13 @@
 ## Backend routes
 
 * User
-  * `POST /api/users` : sign up
+ * `POST /api/users` : sign up
 
 * Movies
-  * `GET /api/movies` : movies index
-  * `GET /api/movies/:id` : movie show
+ * `GET /api/movies` : movies index
+ * `GET /api/movies/:id` : movie show
 
 * Reviews
-  * `POST /api/review` : create a review
-  * `PATCH /api/reviews/:id` : edit a review
-  * `DELETE /api/reviews/:id` : delete a review
+ * `POST /api/review` : create a review
+ * `PATCH /api/reviews/:id` : edit a review
+ * `DELETE /api/reviews/:id` : delete a review
