@@ -5,6 +5,7 @@ column name   | data type | details|
 `id`            | integer  | not null, primary key |
 `username`      | string      |   not null, indexed, unique |
 `top_critic`  | boolean | not null |
+`image`  | string |    |
 `password_digest` | string     |  not null |
 `session_toke` |  string | not null, indexed, unique |
 `created_at` | datetime | not null |
@@ -20,8 +21,10 @@ column name   | data type | details|
 ------------- |-------------| -----|
 `id`          | integer | not null, primary key |
 `title`        | string | not null |
-`year`        | integer | not null |
-`avg_rating` | integer |   (?)     |
+`info`        | string | not null |
+`type`        | string | not null |
+`avg_rating` | integer |       |
+`image`  | string |    |
 `created_at` | datetime | not null |
 `updated_at` | datetime | not null |
 
