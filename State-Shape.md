@@ -1,4 +1,5 @@
-`{
+```
+{
   entities: {
       users : {
             "user1" : {
@@ -42,7 +43,7 @@
             "reviews1" : {
                 id : "1",
                 body : ".....",
-                rating : "100"
+                rating : "100",
                 author_id : "1",
                 movie_id : "1",
             },
@@ -59,7 +60,7 @@
            review: ["Body cannot be blank"]
       },
       ui: {
-          modal: null  
+          modal: null
       },
       session: {
           current_user{
@@ -68,4 +69,5 @@
                }
        },
    }
-}`
+}
+```
