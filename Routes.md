@@ -1,9 +1,9 @@
 ## Frontend routes
 
 * `/` : home page
-* `/movie` : movies index page
-* `/movie/:movieId` : movie show page
-* `/movie/:movieId/reviews` : movie reviews show page
+* `/movie` : movies index
+* `/movie/:movieId` : movie show
+* `/movie/:movieId/reviews` : movie reviews show
 
 ## Backend routes
 
