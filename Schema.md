@@ -13,7 +13,7 @@ column name   | data type | details|
 * index on username, unique: true
 * index on session_token, unique: true
 * top_critic will in boolean true / false
-* Active Storage/AWS for user icon (user.image)
+* Active Storage/AWS for user icon (user.image) by asso
 
 
 # movies 
