@@ -46,3 +46,10 @@ column name   | data type | details|
 * movie_id references movies
 * index on [:author_id, :movie_id], unique: true
 
+# Interested
+
+column name   | data type | details|
+------------- |-------------| -----|
+`id`           | integer  | not null, primary key |
+`user_id` | integer     |  not null, indexed, foreign key |
+`movie_id` | integer | not null, indexed, foreign key |
