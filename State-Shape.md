@@ -6,7 +6,7 @@
                 id : "1",
                 name : "User 1",
                 top_critic : true,
-                reviews_id : ["1"]
+                reviews_id : [1]
             },
             "user2" : {
                 username : "user2",
