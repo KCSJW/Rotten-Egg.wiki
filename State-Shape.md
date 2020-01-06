@@ -2,11 +2,11 @@
 {
   entities: {
       users : {
-            "user1" : {
-                username : "user1",
+            "1" : {
+                id : "1",
                 name : "User 1",
                 top_critic : true,
-                reviews : ["reviews1"]
+                reviews_id : ["1"]
             },
             "user2" : {
                 username : "user2",
