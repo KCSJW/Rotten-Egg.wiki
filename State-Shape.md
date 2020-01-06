@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
       users : {
@@ -55,7 +55,7 @@
                 movie_id : "2",
             }
         },
-         errors: {
+  errors: {  <-----not nest in entities
            login: ["Incorrect username/password combination"],
            review: ["Body cannot be blank"]
       },
