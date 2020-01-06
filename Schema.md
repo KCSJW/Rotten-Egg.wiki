@@ -5,7 +5,6 @@ column name   | data type | details|
 `id`            | integer  | not null, primary key |
 `username`      | string      |   not null, indexed, unique |
 `top_critic`  | boolean | not null |
-`image`  | string |    |
 `password_digest` | string     |  not null |
 `session_toke` |  string | not null, indexed, unique |
 `created_at` | datetime | not null |
@@ -14,6 +13,7 @@ column name   | data type | details|
 * index on username, unique: true
 * index on session_token, unique: true
 * top_critic will in boolean true / false
+* Active Storage/AWS
 
 
 # movies 
