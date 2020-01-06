@@ -23,11 +23,11 @@ column name   | data type | details|
 `title`        | string | not null |
 `info`        | string | not null |
 `type`        | string | not null |
-`image`  | string |    |
 `created_at` | datetime | not null |
 `updated_at` | datetime | not null |
 
 * avg_rating will be changing all the time, will be a method.
+* Active Storage/AWS for movie icon (moive.image) by asso
 
 
 # reviews
