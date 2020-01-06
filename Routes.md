@@ -18,3 +18,6 @@
   * `POST /api/review` : create a review
   * `PATCH /api/reviews/:id` : edit a review
   * `DELETE /api/reviews/:id` : delete a review
+
+* Join Table
+  * only POST and DELETE
