@@ -10,7 +10,7 @@ This is a web allows users search for movies, check ratings, create reviews and 
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Leave a review
+### 4. Leave a review the full CRUE
   * can create review with rating of movies
   * Adequate styling
   * Smooth, bug-free navigation
@@ -22,14 +22,14 @@ This is a web allows users search for movies, check ratings, create reviews and 
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Index of movies
+### 6. Movies
   * page for movie containing show information and reviews
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-### 7. Images
-  * User and movies will have images on their reviews and show page
+### 7. Want to watch join table
+  * 
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
