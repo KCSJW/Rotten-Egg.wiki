@@ -2,8 +2,8 @@
 
 * `/` : home page
 * `/movie` : movies index
-* `/movie/:movieId` : movie show
-* `/movie/:movieId/reviews` : movie reviews show
+* `/movie/:movieId` : movie show 
+* `/user/:userId` : user show 
 
 ## Backend routes
 
