@@ -53,3 +53,6 @@ column name   | data type | details|
 `id`           | integer  | not null, primary key |
 `user_id` | integer     |  not null, indexed, foreign key |
 `movie_id` | integer | not null, indexed, foreign key |
+
+* user_id references users
+* movie_id references movies
