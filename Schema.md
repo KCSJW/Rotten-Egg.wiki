@@ -37,6 +37,7 @@ column name   | data type | details|
 `id`           | integer  | not null, primary key |
 `body`      | text      |   not null |
 `rating`   | integer | not null |
+`troll` | boolean | default: false |
 `author_id` | integer     |  not null, indexed, foreign key |
 `movie_id` | integer | not null, indexed, foreign key |
 `created_at` | datetime | not null |
