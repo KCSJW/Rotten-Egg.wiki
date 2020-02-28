@@ -27,9 +27,3 @@ This is a web allows users search for movies, check ratings, create reviews and 
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-
-### 7. Want to watch join table
-  * 
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
